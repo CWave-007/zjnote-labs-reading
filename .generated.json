@@ -1,0 +1,270 @@
+{
+ "note": "由 opensource/build_repos.py 从主仓生成，请勿手改；改主仓或 repos.yml 后重跑。",
+ "schema_version": 2,
+ "sha_semantics": "dst_sha256 = 子仓产物哈希（唯一权威，消费方按它复算）；src_sha256 = 主仓源文件当次内容哈希（仅 source/data/vendored）；sha256 为 dst_sha256 的兼容别名（旧消费方仍可读）。",
+ "repo": "labs-reading",
+ "package": "labs_reading",
+ "version": "1.54.0",
+ "source_commit": "26403b5f3e57172ad99125b43109e73fab1b7ef5",
+ "source_dirty": false,
+ "deps": [
+  "core",
+  "llm"
+ ],
+ "actual_deps": [
+  "core",
+  "llm",
+  "rag"
+ ],
+ "allow_upward": [
+  {
+   "from": "zjnote.reading.layout",
+   "to": "zjnote.rag.index",
+   "why": "页面自愈重排要读 rag 的 LAYOUT_VERSION 触发重索引；两处都是 try/except 包裹的可选增强"
+  },
+  {
+   "from": "zjnote.reading.figures",
+   "to": "zjnote.rag.index",
+   "why": "同上：图卡侧车版本号与 LAYOUT_VERSION 对齐，缺失时回落固定值"
+  }
+ ],
+ "patches": [],
+ "files": [
+  {
+   "dst": "src/labs_reading/__init__.py",
+   "kind": "generated",
+   "dst_sha256": "667fc5cac1235e10677fb2de4fa4be6d7d3dcfc8c0e7be53f630b2fd43db05e7",
+   "sha256": "667fc5cac1235e10677fb2de4fa4be6d7d3dcfc8c0e7be53f630b2fd43db05e7"
+  },
+  {
+   "dst": "src/labs_reading/__main__.py",
+   "kind": "generated",
+   "dst_sha256": "401bbf460d07aebc0f6900e5ce53f0a2e9d2a68b1b578600970db20dcdfa67cf",
+   "sha256": "401bbf460d07aebc0f6900e5ce53f0a2e9d2a68b1b578600970db20dcdfa67cf"
+  },
+  {
+   "dst": "src/labs_reading/_writes.py",
+   "kind": "source",
+   "src": "zjnote/reading/_writes.py",
+   "src_sha256": "77648c3aa3afd7b1786647bd12023bd1a8603caace35f70861dd95eb3ca365b6",
+   "dst_sha256": "77648c3aa3afd7b1786647bd12023bd1a8603caace35f70861dd95eb3ca365b6",
+   "sha256": "77648c3aa3afd7b1786647bd12023bd1a8603caace35f70861dd95eb3ca365b6"
+  },
+  {
+   "dst": "src/labs_reading/abbrev.py",
+   "kind": "source",
+   "src": "zjnote/reading/abbrev.py",
+   "src_sha256": "e0ca14e04597847273977a9878534ccdd046bbde591c394c9856805671d42588",
+   "dst_sha256": "1ce4081cfd76378ee22ee2797aab10f1c20436dd566f8b198bb87386bd2730c6",
+   "sha256": "1ce4081cfd76378ee22ee2797aab10f1c20436dd566f8b198bb87386bd2730c6",
+   "rewritten": true
+  },
+  {
+   "dst": "src/labs_reading/cropfit.py",
+   "kind": "source",
+   "src": "zjnote/reading/cropfit.py",
+   "src_sha256": "dfd5af83c9735065aee598f6eb5912a5edff51c6ab8383edddfa3009641ccd07",
+   "dst_sha256": "19ae9fc3e67f947f831580d0a6f6c349afbe3387e03e6965dc3b1bc8c44458bc",
+   "sha256": "19ae9fc3e67f947f831580d0a6f6c349afbe3387e03e6965dc3b1bc8c44458bc",
+   "rewritten": true
+  },
+  {
+   "dst": "src/labs_reading/docterms.py",
+   "kind": "source",
+   "src": "zjnote/reading/docterms.py",
+   "src_sha256": "82c3cad0a06639e106d2355aaf58b7c5e75856491af8d96e170e6bcc6b2e3ba3",
+   "dst_sha256": "cf4f3b0a55f90ed55e58d231311951e7e9f0810920a5d8359b4e5365bcce2589",
+   "sha256": "cf4f3b0a55f90ed55e58d231311951e7e9f0810920a5d8359b4e5365bcce2589",
+   "rewritten": true
+  },
+  {
+   "dst": "src/labs_reading/domainterms.py",
+   "kind": "source",
+   "src": "zjnote/reading/domainterms.py",
+   "src_sha256": "ba9cbfc3e976a5d2d1026c77f8bd1d05be3e057cea2f88f9dafd78cde22b322d",
+   "dst_sha256": "ef0fb7471771451b87e0ec701567b6b413421a77f23bf3825f718f27e76aefd8",
+   "sha256": "ef0fb7471771451b87e0ec701567b6b413421a77f23bf3825f718f27e76aefd8",
+   "rewritten": true
+  },
+  {
+   "dst": "src/labs_reading/eval.py",
+   "kind": "source",
+   "src": "zjnote/reading/eval.py",
+   "src_sha256": "2873ffaf77c2c0c0b6818e3300c3bcdcc547ea5b7485ba302651087bdff34fb5",
+   "dst_sha256": "a26de07ada42a7958cf0e1eba60f8f84627e7c5e183ddc31dbd4fd0a79d84696",
+   "sha256": "a26de07ada42a7958cf0e1eba60f8f84627e7c5e183ddc31dbd4fd0a79d84696",
+   "rewritten": true
+  },
+  {
+   "dst": "src/labs_reading/figbind.py",
+   "kind": "source",
+   "src": "zjnote/reading/figbind.py",
+   "src_sha256": "1754b968eb1d9103e7a8052428cb7204e05511f7e16c1221fdda418806cb564d",
+   "dst_sha256": "6c81a2992fe6e779ab422c009eb6827ea5b99e719d463ae27eea25d3297319bb",
+   "sha256": "6c81a2992fe6e779ab422c009eb6827ea5b99e719d463ae27eea25d3297319bb",
+   "rewritten": true
+  },
+  {
+   "dst": "src/labs_reading/figfind.py",
+   "kind": "source",
+   "src": "zjnote/reading/figfind.py",
+   "src_sha256": "e3ed23c1f5bdc0fb26d7d18224065811c6b540c499b99fe659516e11340fd1bd",
+   "dst_sha256": "84fb7eabc62022569049b85b6a8a6758dd6c82c5da5cc3a049903715b2ff8504",
+   "sha256": "84fb7eabc62022569049b85b6a8a6758dd6c82c5da5cc3a049903715b2ff8504",
+   "rewritten": true
+  },
+  {
+   "dst": "src/labs_reading/figscore.py",
+   "kind": "source",
+   "src": "zjnote/reading/figscore.py",
+   "src_sha256": "ac2ba682c3900791ff34a5f93d28b7d6af14c48574f84d5d55a339ddedaa0f04",
+   "dst_sha256": "ac2ba682c3900791ff34a5f93d28b7d6af14c48574f84d5d55a339ddedaa0f04",
+   "sha256": "ac2ba682c3900791ff34a5f93d28b7d6af14c48574f84d5d55a339ddedaa0f04"
+  },
+  {
+   "dst": "src/labs_reading/figtruth.py",
+   "kind": "source",
+   "src": "zjnote/reading/figtruth.py",
+   "src_sha256": "651603794c4f923d391be6e19f86211278e211c53073e896e60afc6db58b1845",
+   "dst_sha256": "6d9476da3fed2929b461c4c4dabd3e87a9d8941b1bdc2f7a11801c6afa0ed3f0",
+   "sha256": "6d9476da3fed2929b461c4c4dabd3e87a9d8941b1bdc2f7a11801c6afa0ed3f0",
+   "rewritten": true
+  },
+  {
+   "dst": "src/labs_reading/figure_vocab.bin",
+   "kind": "data",
+   "src": "zjnote/reading/figure_vocab.bin",
+   "src_sha256": "e5ff65eb3b1bfb0e3290036a60929f0ce5f991ee728fb8682862c148ccd793e6",
+   "dst_sha256": "e5ff65eb3b1bfb0e3290036a60929f0ce5f991ee728fb8682862c148ccd793e6",
+   "sha256": "e5ff65eb3b1bfb0e3290036a60929f0ce5f991ee728fb8682862c148ccd793e6"
+  },
+  {
+   "dst": "src/labs_reading/figures.py",
+   "kind": "source",
+   "src": "zjnote/reading/figures.py",
+   "src_sha256": "a0a380a9c6355b7c196206cace5532910c2711dd0860151db5ddac01fc53b73d",
+   "dst_sha256": "7d6dcc7b1f1c175758bcddd0f6ff35e268f86bd2bbe7703e05010cfb5a160096",
+   "sha256": "7d6dcc7b1f1c175758bcddd0f6ff35e268f86bd2bbe7703e05010cfb5a160096",
+   "rewritten": true
+  },
+  {
+   "dst": "src/labs_reading/geom.py",
+   "kind": "source",
+   "src": "zjnote/reading/geom.py",
+   "src_sha256": "523bfb5965e6c160347228b7d4dddd4f485fafb26147eefbc5944930165331e5",
+   "dst_sha256": "523bfb5965e6c160347228b7d4dddd4f485fafb26147eefbc5944930165331e5",
+   "sha256": "523bfb5965e6c160347228b7d4dddd4f485fafb26147eefbc5944930165331e5"
+  },
+  {
+   "dst": "src/labs_reading/glossary_dict.json",
+   "kind": "data",
+   "src": "zjnote/reading/glossary_dict.json",
+   "src_sha256": "d7b365b306aa8e591b95b032f30972219e65637fd4ef176f56b0103e5acbeb2a",
+   "dst_sha256": "d7b365b306aa8e591b95b032f30972219e65637fd4ef176f56b0103e5acbeb2a",
+   "sha256": "d7b365b306aa8e591b95b032f30972219e65637fd4ef176f56b0103e5acbeb2a"
+  },
+  {
+   "dst": "src/labs_reading/labels.py",
+   "kind": "source",
+   "src": "zjnote/reading/labels.py",
+   "src_sha256": "63fbc02a06621db57bbe7973edb6c1495d0a55530ed3a6c978a692b84fda9f31",
+   "dst_sha256": "63fbc02a06621db57bbe7973edb6c1495d0a55530ed3a6c978a692b84fda9f31",
+   "sha256": "63fbc02a06621db57bbe7973edb6c1495d0a55530ed3a6c978a692b84fda9f31"
+  },
+  {
+   "dst": "src/labs_reading/layout.py",
+   "kind": "source",
+   "src": "zjnote/reading/layout.py",
+   "src_sha256": "3ad19b6a9612c67663c901999a3df240b242f1f3127a1f164a5a02261bc0d2e2",
+   "dst_sha256": "d65f2e7758133571986299e9ca91282789767ff9b4a29b178185978ae6880981",
+   "sha256": "d65f2e7758133571986299e9ca91282789767ff9b4a29b178185978ae6880981",
+   "rewritten": true
+  },
+  {
+   "dst": "src/labs_reading/locator.py",
+   "kind": "source",
+   "src": "zjnote/reading/locator.py",
+   "src_sha256": "155962fcb519d3a4de921700983fbdb9bc6c8a92b49d8d45795b8e2a5f5c33e4",
+   "dst_sha256": "01f8459b262a6e3b5d44aee5b9edaea42ce0aec4ce09431359beaee054bfcdf0",
+   "sha256": "01f8459b262a6e3b5d44aee5b9edaea42ce0aec4ce09431359beaee054bfcdf0",
+   "rewritten": true
+  },
+  {
+   "dst": "src/labs_reading/merge.py",
+   "kind": "source",
+   "src": "zjnote/reading/merge.py",
+   "src_sha256": "e5111272e8b795a55b61531598e708e38adb8db62ccc0cbbcfd1124a0ba778c5",
+   "dst_sha256": "e5111272e8b795a55b61531598e708e38adb8db62ccc0cbbcfd1124a0ba778c5",
+   "sha256": "e5111272e8b795a55b61531598e708e38adb8db62ccc0cbbcfd1124a0ba778c5"
+  },
+  {
+   "dst": "src/labs_reading/pdfguard.py",
+   "kind": "source",
+   "src": "zjnote/reading/pdfguard.py",
+   "src_sha256": "179c16ca5e4314835ec052eaee053bc15c4d55257ef15f25a7bc061f6f8b03aa",
+   "dst_sha256": "5e1d58fbb857d5c27ec7ba8bf1f079a7a9df550220dfa966a9589a4cf4660776",
+   "sha256": "5e1d58fbb857d5c27ec7ba8bf1f079a7a9df550220dfa966a9589a4cf4660776",
+   "rewritten": true
+  },
+  {
+   "dst": "src/labs_reading/pdfsrc.py",
+   "kind": "source",
+   "src": "zjnote/reading/pdfsrc.py",
+   "src_sha256": "4a56ba312411ca7b7d8a132a539ea7c06bf942b63f63b2a7873a18ea337501c4",
+   "dst_sha256": "43f6133741d8c5ba129bd1ab24d577c46dada11416981ab505e874b8f1ff1d5a",
+   "sha256": "43f6133741d8c5ba129bd1ab24d577c46dada11416981ab505e874b8f1ff1d5a",
+   "rewritten": true
+  },
+  {
+   "dst": "src/labs_reading/render.py",
+   "kind": "source",
+   "src": "zjnote/reading/render.py",
+   "src_sha256": "51894d2341cdfb4e2edc6e0f0091a3f46a51585dbcf321817cdb633b59e6db78",
+   "dst_sha256": "6146d122351bd41e7518351fcd167cb6338045eef1e85eb72a437dff385a474b",
+   "sha256": "6146d122351bd41e7518351fcd167cb6338045eef1e85eb72a437dff385a474b",
+   "rewritten": true
+  },
+  {
+   "dst": "src/labs_reading/sentences.py",
+   "kind": "source",
+   "src": "zjnote/reading/sentences.py",
+   "src_sha256": "38b5c6afac072205d931be9af8a879ec8818b42805bacfc749f42e8c65f02a36",
+   "dst_sha256": "38b5c6afac072205d931be9af8a879ec8818b42805bacfc749f42e8c65f02a36",
+   "sha256": "38b5c6afac072205d931be9af8a879ec8818b42805bacfc749f42e8c65f02a36"
+  },
+  {
+   "dst": "src/labs_reading/tablepipe.py",
+   "kind": "source",
+   "src": "zjnote/reading/tablepipe.py",
+   "src_sha256": "469218a0caa45fba8fe49a973fedbc2a3e1fc17e20d506bf7b671baa6697262c",
+   "dst_sha256": "469218a0caa45fba8fe49a973fedbc2a3e1fc17e20d506bf7b671baa6697262c",
+   "sha256": "469218a0caa45fba8fe49a973fedbc2a3e1fc17e20d506bf7b671baa6697262c"
+  },
+  {
+   "dst": "src/labs_reading/tables.py",
+   "kind": "source",
+   "src": "zjnote/reading/tables.py",
+   "src_sha256": "e9c8c2f33d5aa11d2d101298cfdc2c315bd5088fd91bf7518147d400dd372395",
+   "dst_sha256": "c03d159b85747ecc5a68b148499b93141c972a667dfcd1712b6c6aa38934a086",
+   "sha256": "c03d159b85747ecc5a68b148499b93141c972a667dfcd1712b6c6aa38934a086",
+   "rewritten": true
+  },
+  {
+   "dst": "src/labs_reading/tabular.py",
+   "kind": "source",
+   "src": "zjnote/reading/tabular.py",
+   "src_sha256": "9e417c3e7ae61469fbdc9f3a03a66626991938a45a98d46e0acffa39e42db9f9",
+   "dst_sha256": "9e417c3e7ae61469fbdc9f3a03a66626991938a45a98d46e0acffa39e42db9f9",
+   "sha256": "9e417c3e7ae61469fbdc9f3a03a66626991938a45a98d46e0acffa39e42db9f9"
+  },
+  {
+   "dst": "src/labs_reading/translate.py",
+   "kind": "source",
+   "src": "zjnote/reading/translate.py",
+   "src_sha256": "3ad59df3609a1116f77e4db8640c735ee94732bcfe8787d21fa31c8f61d74fec",
+   "dst_sha256": "18ca4def1043012174d292b2845161be73ffd0f61f9a403f42421b1e03417a8c",
+   "sha256": "18ca4def1043012174d292b2845161be73ffd0f61f9a403f42421b1e03417a8c",
+   "rewritten": true
+  }
+ ]
+}

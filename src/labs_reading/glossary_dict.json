@@ -1,0 +1,309 @@
+{
+ "_doc": [
+  "图内缩写离线词典（v1.35.0 / 第 34 轮 · P2/M2）。",
+  "零编造的落地方式：**每条都必须能指回出处**——",
+  "  · source_kind=url           → source 是官方数据集页/权威文档；",
+  "  · source_kind=doc            → source 形如 doc:<doc_id>，出处是库内这篇文献的正文；",
+  "  · source_kind=standard-gloss → 该缩写的中文译法是计量领域的标准译名（不涉及事实主张），source 可空。",
+  "用户可在 data/glossary/dict__global.json 里追加/覆盖同名缩写（本地优先）。",
+  "字段：abbr 缩写 / full 英文全称 / zh 中文（术语译名或类别标注）/ kind 类别 / source / source_kind"
+ ],
+ "entries": [
+  {
+   "abbr": "KITTI",
+   "full": "Karlsruhe Institute of Technology and Toyota Technological Institute",
+   "zh": "KITTI（自动驾驶）",
+   "kind": "dataset",
+   "source": "https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=10937757",
+   "source_kind": "url"
+  },
+  {
+   "abbr": "DTD",
+   "full": "Describable Textures Dataset",
+   "zh": "DTD（纹理）",
+   "kind": "dataset",
+   "source": "https://docs.pytorch.org/vision/0.13/_modules/torchvision/datasets/dtd.html",
+   "source_kind": "url"
+  },
+  {
+   "abbr": "SUN397",
+   "full": "Scene UNderstanding 397 categories",
+   "zh": "SUN397（场景）",
+   "kind": "dataset",
+   "source": "https://docs.pytorch.org/vision/stable/generated/torchvision.datasets.SUN397.html",
+   "source_kind": "url"
+  },
+  {
+   "abbr": "RESISC45",
+   "full": "Remote Sensing Image Scene Classification (45 classes)",
+   "zh": "RESISC45（遥感场景）",
+   "kind": "dataset",
+   "source": "https://noda.ac.cn/datasharing/datasetDetails/6ab475f76e9d28541b592b74",
+   "source_kind": "url"
+  },
+  {
+   "abbr": "CLEVR",
+   "full": "Compositional Language and Elementary Visual Reasoning",
+   "zh": "CLEVR（组合推理）",
+   "kind": "dataset",
+   "source": "https://arxiv.org/html/2504.21464v1",
+   "source_kind": "doc-secondary"
+  },
+  {
+   "abbr": "RETINO",
+   "full": "RETINO retinal fundus dataset (diabetic retinopathy grading)",
+   "zh": "RETINO（眼底）",
+   "kind": "dataset",
+   "source": "https://arxiv.org/html/2504.21464v1",
+   "source_kind": "doc-secondary"
+  },
+  {
+   "abbr": "Retino",
+   "full": "RETINO retinal fundus dataset (diabetic retinopathy grading)",
+   "zh": "RETINO（眼底）",
+   "kind": "dataset",
+   "source": "https://arxiv.org/html/2504.21464v1",
+   "source_kind": "doc-secondary"
+  },
+  {
+   "abbr": "mAP",
+   "full": "mean Average Precision",
+   "zh": "平均精度均值",
+   "kind": "metric",
+   "source": "",
+   "source_kind": "standard-gloss"
+  },
+  {
+   "abbr": "AP",
+   "full": "Average Precision",
+   "zh": "平均精度",
+   "kind": "metric",
+   "source": "",
+   "source_kind": "standard-gloss"
+  },
+  {
+   "abbr": "ACC",
+   "full": "Accuracy",
+   "zh": "准确率",
+   "kind": "metric",
+   "source": "",
+   "source_kind": "standard-gloss"
+  },
+  {
+   "abbr": "Accuracy",
+   "full": "Accuracy",
+   "zh": "准确率",
+   "kind": "metric",
+   "source": "",
+   "source_kind": "standard-gloss"
+  },
+  {
+   "abbr": "F1",
+   "full": "F1 score",
+   "zh": "F1 值",
+   "kind": "metric",
+   "source": "",
+   "source_kind": "standard-gloss"
+  },
+  {
+   "abbr": "IoU",
+   "full": "Intersection over Union",
+   "zh": "交并比",
+   "kind": "metric",
+   "source": "",
+   "source_kind": "standard-gloss"
+  },
+  {
+   "abbr": "PPL",
+   "full": "Perplexity",
+   "zh": "困惑度",
+   "kind": "metric",
+   "source": "",
+   "source_kind": "standard-gloss"
+  },
+  {
+   "abbr": "TTFT",
+   "full": "Time To First Token",
+   "zh": "首字延迟",
+   "kind": "metric",
+   "source": "",
+   "source_kind": "standard-gloss"
+  },
+  {
+   "abbr": "TPOT",
+   "full": "Time Per Output Token",
+   "zh": "每输出字耗时",
+   "kind": "metric",
+   "source": "",
+   "source_kind": "standard-gloss"
+  },
+  {
+   "abbr": "JCT",
+   "full": "Job Completion Time",
+   "zh": "作业完成时间",
+   "kind": "metric",
+   "source": "",
+   "source_kind": "standard-gloss"
+  },
+  {
+   "abbr": "SLO",
+   "full": "Service Level Objective",
+   "zh": "服务等级目标",
+   "kind": "metric",
+   "source": "",
+   "source_kind": "standard-gloss"
+  },
+  {
+   "abbr": "DoD",
+   "full": "Degree of Distortion",
+   "zh": "失真度",
+   "kind": "metric",
+   "source": "",
+   "source_kind": "standard-gloss"
+  },
+  {
+   "abbr": "Source",
+   "full": "Source domain",
+   "zh": "源域",
+   "kind": "axis",
+   "source": "",
+   "source_kind": "standard-gloss"
+  },
+  {
+   "abbr": "Target",
+   "full": "Target domain",
+   "zh": "目标域",
+   "kind": "axis",
+   "source": "",
+   "source_kind": "standard-gloss"
+  },
+  {
+   "abbr": "GPU",
+   "full": "",
+   "zh": "图形处理器",
+   "kind": "term",
+   "source": "",
+   "source_kind": "standard-gloss"
+  },
+  {
+   "abbr": "HBM",
+   "full": "",
+   "zh": "高带宽内存",
+   "kind": "term",
+   "source": "",
+   "source_kind": "standard-gloss"
+  },
+  {
+   "abbr": "DDR",
+   "full": "",
+   "zh": "双倍数据率内存",
+   "kind": "term",
+   "source": "",
+   "source_kind": "standard-gloss"
+  },
+  {
+   "abbr": "BER",
+   "full": "",
+   "zh": "误码率",
+   "kind": "term",
+   "source": "",
+   "source_kind": "standard-gloss"
+  },
+  {
+   "abbr": "PIC",
+   "full": "",
+   "zh": "光子集成电路",
+   "kind": "term",
+   "source": "",
+   "source_kind": "standard-gloss"
+  },
+  {
+   "abbr": "SiN",
+   "full": "",
+   "zh": "氮化硅",
+   "kind": "term",
+   "source": "",
+   "source_kind": "standard-gloss"
+  },
+  {
+   "abbr": "ADC",
+   "full": "",
+   "zh": "模数转换器",
+   "kind": "term",
+   "source": "",
+   "source_kind": "standard-gloss"
+  },
+  {
+   "abbr": "DAC",
+   "full": "",
+   "zh": "数模转换器",
+   "kind": "term",
+   "source": "",
+   "source_kind": "standard-gloss"
+  },
+  {
+   "abbr": "KV cache",
+   "full": "",
+   "zh": "KV 缓存",
+   "kind": "term",
+   "source": "",
+   "source_kind": "standard-gloss"
+  },
+  {
+   "abbr": "Init",
+   "full": "",
+   "zh": "初始化",
+   "kind": "term",
+   "source": "",
+   "source_kind": "standard-gloss"
+  },
+  {
+   "abbr": "SNR",
+   "full": "",
+   "zh": "信噪比",
+   "kind": "term",
+   "source": "",
+   "source_kind": "standard-gloss"
+  },
+  {
+   "abbr": "MAC",
+   "full": "",
+   "zh": "乘加运算",
+   "kind": "term",
+   "source": "",
+   "source_kind": "standard-gloss"
+  },
+  {
+   "abbr": "LLM",
+   "full": "",
+   "zh": "大语言模型",
+   "kind": "term",
+   "source": "",
+   "source_kind": "standard-gloss"
+  },
+  {
+   "abbr": "VM",
+   "full": "",
+   "zh": "虚拟机",
+   "kind": "term",
+   "source": "",
+   "source_kind": "standard-gloss"
+  },
+  {
+   "abbr": "PUE",
+   "full": "",
+   "zh": "电能利用效率",
+   "kind": "term",
+   "source": "",
+   "source_kind": "standard-gloss"
+  },
+  {
+   "abbr": "TCO",
+   "full": "",
+   "zh": "总拥有成本",
+   "kind": "term",
+   "source": "",
+   "source_kind": "standard-gloss"
+  }
+ ]
+}
